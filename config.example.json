@@ -1,0 +1,13 @@
+{
+  "api_url": "https://graph.facebook.com/v22.0/ads_archive",
+  "params": {
+    "access_token": "<YOUR_META_ACCESS_TOKEN>",
+    "ad_reached_countries": "KR",
+    "search_terms": "경쟁사명",
+    "ad_type": "ALL",
+    "fields": "id,page_name,ad_creation_time,ad_delivery_start_time,ad_delivery_stop_time,ad_snapshot_url",
+    "limit": 100
+  },
+  "key_field": "id",
+  "notify_webhook_url": ""
+}
